@@ -1,1 +1,2 @@
 "# My frist Git practice" 
+"Git is awesome!" 
