@@ -1,2 +1,3 @@
 "# My frist Git practice" 
 "Git is awesome!" 
+I am learning Git on main branch.
