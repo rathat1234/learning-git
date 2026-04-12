@@ -22,6 +22,16 @@
 * branch 생성 및 전환 실습
 * merge 실습
 
+### Day 3 (2026.04.12)
+
+* Python 클래스 \& 객체지향 프로그래밍
+* 예외 처리 (try-except-finally)
+* 파일 입출력 (read, write, CSV)
+* 실무 유틸리티 제작 (파일 정리 프로그램)
+* Week 1 완료! ✅
+
+
+
 ## 🛠️ 사용 기술
 
 * Git
